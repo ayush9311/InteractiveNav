@@ -1,0 +1,90 @@
+/* Reset default margins */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Fixed Navigation Bar */
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background-color: transparent;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 60px;
+  transition: all 0.4s ease;
+  z-index: 1000;
+}
+
+nav.scrolled {
+  background-color: #0072ff;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+}
+
+.logo {
+  color: white;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.nav-item {
+  text-decoration: none;
+  color: white;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.nav-item:hover {
+  color: #ffeb3b;
+}
+
+/* Underline animation on hover */
+.nav-item::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  background-color: #ffeb3b;
+  bottom: -5px;
+  left: 0;
+  transition: 0.3s ease;
+}
+
+.nav-item:hover::after {
+  width: 100%;
+}
+
+/* Page sections for scrolling */
+.section {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  color: #333;
+  background: linear-gradient(135deg, #89f7fe, #66a6ff);
+  text-align: center;
+  padding: 20px;
+}
+
+.section:nth-child(even) {
+  background: linear-gradient(135deg, #0072ff, #00c6ff);
+  color: white;
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
